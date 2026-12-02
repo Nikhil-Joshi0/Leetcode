@@ -9,7 +9,8 @@ class Node{
         prev = next = nullptr;
     }
 };
-
+//TC = put, key o(1)
+//SC = o(capacity)
 
 class LRUCache {
 public:
